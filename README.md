@@ -38,7 +38,7 @@ Application source code is maintained in the separate [TopOut repository](https:
 - 움직임과 자세를 분석해 등반 시작·종료 시점 감지
 - 한 번의 촬영에서 여러 등반 시도 자동 구분
 - 자동으로 찾은 구간의 시작점·종료점 정밀 조정
-- 자동 구간 편집 여백: iOS 앞뒤 3초, Android 시작 전 5초·종료 후 3초 (원본 영상 범위 내)
+- 자동 구간 편집 여백: 앞뒤 3초 (원본 영상 범위 내)
 - 선택 구간에 맞춘 타임라인 확대와 수정 구간 자동 미리보기
 - 원하는 등반 장면만 사진 앱 또는 갤러리에 저장
 - 저장된 실제 영상을 TopOut 안에서 다시 열어 확인
@@ -140,6 +140,7 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 - iOS: 등반자 주변을 집중해서 분석해 작게 보이는 등반자와 빠른 동작도 더 잘 추적
 - iOS: 화면 회전 잠금을 켜 둬도 녹화 전에는 휴대폰 방향에 맞춰 세로·가로 화면 전환
 - 결과 화면 타임라인이 선택한 구간 길이에 맞춰 확대
+- Android: 자동 구간 편집 여백을 iOS와 같은 앞뒤 3초로 통일
 
 ### TopOut 3.0
 
@@ -211,7 +212,7 @@ After recording, review the suggested clips, fine-tune their start and end point
 - On-device movement and pose analysis for climb start and end detection
 - Automatic separation of multiple attempts in one recording
 - Precise start and end point adjustment
-- Automatic clip padding: 3 seconds on each side on iOS; 5 seconds before and 3 seconds after on Android, within the source video bounds
+- Automatic clip padding: 3 seconds on each side, within the source video bounds
 - On iOS, saved-video lookup is limited to 20 seconds; review controls recover if verification fails
 - Timeline zoom fitted to the selected range and automatic preview after trim changes
 - Save only selected climbing clips to Photos or your gallery
@@ -311,6 +312,7 @@ When reporting a problem, please include your device model, operating-system ver
 - iOS: analysis focuses on the area around the climber, tracking small or fast-moving climbers better
 - iOS: the camera screen follows the phone's orientation before recording even with rotation lock on
 - The review timeline zooms to fit the selected range
+- Android: automatic clip padding is now 3 seconds on each side, matching iOS
 
 ### TopOut 3.0
 
