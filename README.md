@@ -8,7 +8,7 @@
 
 `iOS 출시 완료 · Available on iOS` · `Android 출시 완료 · Available on Android`
 
-<sub>iOS 3.0 build 23 · Android 3.0 versionCode 23</sub>
+<sub>iOS 3.1 build 24 · Android 3.1 versionCode 24</sub>
 
 [App Store](https://apps.apple.com/app/id6790163178) · [Google Play](https://play.google.com/store/apps/details?id=com.topout.cam)
 
@@ -104,14 +104,14 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 - iOS 16.0 이상
 - Swift · UIKit · AVFoundation
 - Apple Vision · Core ML MobileSAM
-- 현재 버전: 3.0 build 23
+- 현재 버전: 3.1 build 24
 
 #### Android
 
 - Android 8.0(API 26) 이상
 - Kotlin · Jetpack Compose · CameraX
 - RTMPose · ONNX Runtime (포즈·MobileSAM)
-- 현재 버전: 3.0 versionCode 23
+- 현재 버전: 3.1 versionCode 24
 
 기기별 카메라 하드웨어, 지원 포맷, 촬영 환경과 자세 인식 결과에 따라 자동 감지 정확도에는 차이가 있을 수 있습니다.
 
@@ -132,6 +132,14 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 - [TopOut 고객지원](https://biyonghiyon.github.io/TopOut-app/?lang=ko)
 - [GitHub Issues](https://github.com/BIYONGHIYON/TopOut-app/issues)
 - 이메일: [byeonghyeon383@gmail.com](mailto:byeonghyeon383@gmail.com)
+
+### TopOut 3.1
+
+- 등반 자세 인식 정확도 향상: 손목·발목 위치가 더 정확해져 등반 시작·종료 시점을 더 정확하게 감지
+- Android: 자세 인식 모델을 RTMPose로 교체
+- iOS: 등반자 주변을 집중해서 분석해 작게 보이는 등반자와 빠른 동작도 더 잘 추적
+- iOS: 화면 회전 잠금을 켜 둬도 녹화 전에는 휴대폰 방향에 맞춰 세로·가로 화면 전환
+- 결과 화면 타임라인이 선택한 구간 길이에 맞춰 확대
 
 ### TopOut 3.0
 
@@ -267,14 +275,14 @@ Potential options include FHD or 4K, 30fps or 60fps, 9:16·4:5·3:4·1:1, and po
 - iOS 16.0 or later
 - Swift · UIKit · AVFoundation
 - Apple Vision · Core ML MobileSAM
-- Current version: 3.0 build 23
+- Current version: 3.1 build 24
 
 #### Android
 
 - Android 8.0(API 26) or later
 - Kotlin · Jetpack Compose · CameraX
 - RTMPose · ONNX Runtime (pose and MobileSAM)
-- Current version: 3.0 versionCode 23
+- Current version: 3.1 versionCode 24
 
 Detection accuracy may vary with camera hardware, supported formats, filming conditions, and pose-estimation results.
 
@@ -295,6 +303,14 @@ When reporting a problem, please include your device model, operating-system ver
 - [TopOut Support](https://biyonghiyon.github.io/TopOut-app/?lang=en)
 - [GitHub Issues](https://github.com/BIYONGHIYON/TopOut-app/issues)
 - Email: [byeonghyeon383@gmail.com](mailto:byeonghyeon383@gmail.com)
+
+### TopOut 3.1
+
+- More accurate climbing pose recognition: wrists and ankles are located more precisely, so climb start and end are detected more accurately
+- Android: the pose model is now RTMPose
+- iOS: analysis focuses on the area around the climber, tracking small or fast-moving climbers better
+- iOS: the camera screen follows the phone's orientation before recording even with rotation lock on
+- The review timeline zooms to fit the selected range
 
 ### TopOut 3.0
 
