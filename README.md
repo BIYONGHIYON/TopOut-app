@@ -8,7 +8,7 @@
 
 `iOS 출시 완료 · Available on iOS` · `Android 출시 완료 · Available on Android`
 
-<sub>iOS 3.1 build 24 · Android 3.1 versionCode 24</sub>
+<sub>iOS 3.1.1 build 25 · Android 3.1 versionCode 24</sub>
 
 [App Store](https://apps.apple.com/app/id6790163178) · [Google Play](https://play.google.com/store/apps/details?id=com.topout.cam)
 
@@ -104,7 +104,7 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 - iOS 16.0 이상
 - Swift · UIKit · AVFoundation
 - Apple Vision · Core ML MobileSAM
-- 현재 버전: 3.1 build 24
+- 현재 버전: 3.1.1 build 25
 
 #### Android
 
@@ -132,6 +132,13 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 - [TopOut 고객지원](https://biyonghiyon.github.io/TopOut-app/?lang=ko)
 - [GitHub Issues](https://github.com/BIYONGHIYON/TopOut-app/issues)
 - 이메일: [byeonghyeon383@gmail.com](mailto:byeonghyeon383@gmail.com)
+
+### TopOut 3.1.1 (iOS)
+
+- iPhone Duo처럼 화면이 넓은 기기에서 촬영 화면과 결과 화면 영상이 좌우 검은 여백 없이 화면을 채움
+- 화면을 채울 때도 탑홀드 테두리가 탭한 홀드에 정확히 맞도록 수정
+- 설정 버튼이 준비 완료 버튼에 붙어 보이던 배치 수정
+- 기기를 접고 펴거나 돌릴 때 구간 확대 조절 손잡이가 늘어나 보이던 문제 수정
 
 ### TopOut 3.1
 
@@ -276,7 +283,7 @@ Potential options include FHD or 4K, 30fps or 60fps, 9:16·4:5·3:4·1:1, and po
 - iOS 16.0 or later
 - Swift · UIKit · AVFoundation
 - Apple Vision · Core ML MobileSAM
-- Current version: 3.1 build 24
+- Current version: 3.1.1 build 25
 
 #### Android
 
@@ -304,6 +311,13 @@ When reporting a problem, please include your device model, operating-system ver
 - [TopOut Support](https://biyonghiyon.github.io/TopOut-app/?lang=en)
 - [GitHub Issues](https://github.com/BIYONGHIYON/TopOut-app/issues)
 - Email: [byeonghyeon383@gmail.com](mailto:byeonghyeon383@gmail.com)
+
+### TopOut 3.1.1 (iOS)
+
+- On wide screens such as iPhone Duo, the camera and review video now fill the screen without black side bars
+- The finish-hold outline stays aligned with the tapped hold when the video fills the screen
+- The settings button no longer sits against the Ready button
+- The range-zoom slider handle no longer stretches when the device is folded, unfolded, or rotated
 
 ### TopOut 3.1
 
