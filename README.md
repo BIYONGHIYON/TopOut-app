@@ -39,12 +39,13 @@ Application source code is maintained in the separate [TopOut repository](https:
 - 한 번의 촬영에서 여러 등반 시도 자동 구분
 - 자동으로 찾은 구간의 시작점·종료점 정밀 조정
 - 자동 구간 편집 여백: iOS 앞뒤 3초, Android 시작 전 5초·종료 후 3초 (원본 영상 범위 내)
-- 최대 30배 타임라인 확대와 수정 구간 자동 미리보기
+- 선택 구간에 맞춘 타임라인 확대와 수정 구간 자동 미리보기
 - 원하는 등반 장면만 사진 앱 또는 갤러리에 저장
 - 저장된 실제 영상을 TopOut 안에서 다시 열어 확인
 - iOS 저장본 조회는 최대 20초 안에 확인하고, 확인 실패 시 결과 화면에서 다시 조작 가능
 - 녹화 중단과 저장공간 부족 상황에 안전하게 대응
 - 장시간 촬영을 위한 실시간 화면 끄기
+- iOS는 화면 회전 잠금을 켜 둬도 녹화 전에는 휴대폰 방향에 맞춰 세로·가로 화면 전환
 - 탑홀드 마스크는 결과 화면에서 영상을 멈추고, 확대한 뒤 탑홀드를 탭해 원하는 장면 기준으로 지정
 
 ### 9개 언어 지원
@@ -109,7 +110,7 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 
 - Android 8.0(API 26) 이상
 - Kotlin · Jetpack Compose · CameraX
-- MoveNet Thunder · LiteRT · ONNX Runtime MobileSAM
+- RTMPose · ONNX Runtime (포즈·MobileSAM)
 - 현재 버전: 3.0 versionCode 23
 
 기기별 카메라 하드웨어, 지원 포맷, 촬영 환경과 자세 인식 결과에 따라 자동 감지 정확도에는 차이가 있을 수 있습니다.
@@ -204,11 +205,12 @@ After recording, review the suggested clips, fine-tune their start and end point
 - Precise start and end point adjustment
 - Automatic clip padding: 3 seconds on each side on iOS; 5 seconds before and 3 seconds after on Android, within the source video bounds
 - On iOS, saved-video lookup is limited to 20 seconds; review controls recover if verification fails
-- Up to 30× timeline zoom and automatic preview after trim changes
+- Timeline zoom fitted to the selected range and automatic preview after trim changes
 - Save only selected climbing clips to Photos or your gallery
 - Open the actual saved video again inside TopOut
 - Safe recording finalization during interruptions or low-storage conditions
 - Optional live-preview shutdown for long recording sessions
+- On iOS, the camera screen follows the phone's orientation before recording even with rotation lock on
 - Set the top-hold mask in review: pause, zoom in, and tap the finish hold in the frame you want
 
 ### Available in 9 Languages
@@ -271,7 +273,7 @@ Potential options include FHD or 4K, 30fps or 60fps, 9:16·4:5·3:4·1:1, and po
 
 - Android 8.0(API 26) or later
 - Kotlin · Jetpack Compose · CameraX
-- MoveNet Thunder · LiteRT · ONNX Runtime MobileSAM
+- RTMPose · ONNX Runtime (pose and MobileSAM)
 - Current version: 3.0 versionCode 23
 
 Detection accuracy may vary with camera hardware, supported formats, filming conditions, and pose-estimation results.
