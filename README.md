@@ -8,7 +8,7 @@
 
 `iOS 출시 완료 · Available on iOS` · `Android 출시 완료 · Available on Android`
 
-<sub>iOS 3.1.1 build 25 · Android 3.1 versionCode 24</sub>
+<sub>iOS 3.1.2 build 26 · Android 3.1.1 versionCode 25</sub>
 
 [App Store](https://apps.apple.com/app/id6790163178) · [Google Play](https://play.google.com/store/apps/details?id=com.topout.cam)
 
@@ -104,14 +104,14 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 - iOS 16.0 이상
 - Swift · UIKit · AVFoundation
 - Apple Vision · Core ML MobileSAM
-- 현재 버전: 3.1.1 build 25
+- 현재 버전: 3.1.2 build 26
 
 #### Android
 
 - Android 8.0(API 26) 이상
 - Kotlin · Jetpack Compose · CameraX
 - RTMPose · ONNX Runtime (포즈·MobileSAM)
-- 현재 버전: 3.1 versionCode 24
+- 현재 버전: 3.1.1 versionCode 25
 
 기기별 카메라 하드웨어, 지원 포맷, 촬영 환경과 자세 인식 결과에 따라 자동 감지 정확도에는 차이가 있을 수 있습니다.
 
@@ -133,12 +133,14 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 - [GitHub Issues](https://github.com/BIYONGHIYON/TopOut-app/issues)
 - 이메일: [byeonghyeon383@gmail.com](mailto:byeonghyeon383@gmail.com)
 
-### TopOut 3.1.1 (iOS)
+### TopOut 3.1.2 (iOS) · 3.1.1 (Android)
 
-- iPhone Duo처럼 화면이 넓은 기기에서 촬영 화면과 결과 화면 영상이 좌우 검은 여백 없이 화면을 채움
-- 화면을 채울 때도 탑홀드 테두리가 탭한 홀드에 정확히 맞도록 수정
-- 설정 버튼이 준비 완료 버튼에 붙어 보이던 배치 수정
-- 기기를 접고 펴거나 돌릴 때 구간 확대 조절 손잡이가 늘어나 보이던 문제 수정
+- 준비 완료 버튼은 분석 모델 준비가 끝난 뒤 켜져, 매트 경계 분석이 더 안정적으로 시작
+- 녹화 시작 카운트다운 동안 자세 인식 모델을 미리 준비해 녹화 중 메모리 사용 급증을 줄임
+- iOS: iPhone Duo처럼 화면이 넓은 기기에서 촬영·결과 화면 영상이 좌우 검은 여백 없이 화면을 채우고, 탑홀드 테두리도 홀드에 정확히 맞음
+- iOS: iPhone Duo에서 준비 완료 후 기기를 펼쳐도 영상 비율과 매트 경계선이 그대로 유지
+- iOS: iPhone Duo에서 결과 화면 버튼과 촬영 화면 하단 아이콘이 가운데·좌우 대칭으로 정렬
+- iOS: 기기를 접고 펴거나 돌릴 때 구간 확대 조절 손잡이가 늘어나 보이던 문제 수정
 
 ### TopOut 3.1
 
@@ -283,14 +285,14 @@ Potential options include FHD or 4K, 30fps or 60fps, 9:16·4:5·3:4·1:1, and po
 - iOS 16.0 or later
 - Swift · UIKit · AVFoundation
 - Apple Vision · Core ML MobileSAM
-- Current version: 3.1.1 build 25
+- Current version: 3.1.2 build 26
 
 #### Android
 
 - Android 8.0(API 26) or later
 - Kotlin · Jetpack Compose · CameraX
 - RTMPose · ONNX Runtime (pose and MobileSAM)
-- Current version: 3.1 versionCode 24
+- Current version: 3.1.1 versionCode 25
 
 Detection accuracy may vary with camera hardware, supported formats, filming conditions, and pose-estimation results.
 
@@ -312,12 +314,14 @@ When reporting a problem, please include your device model, operating-system ver
 - [GitHub Issues](https://github.com/BIYONGHIYON/TopOut-app/issues)
 - Email: [byeonghyeon383@gmail.com](mailto:byeonghyeon383@gmail.com)
 
-### TopOut 3.1.1 (iOS)
+### TopOut 3.1.2 (iOS) · 3.1.1 (Android)
 
-- On wide screens such as iPhone Duo, the camera and review video now fill the screen without black side bars
-- The finish-hold outline stays aligned with the tapped hold when the video fills the screen
-- The settings button no longer sits against the Ready button
-- The range-zoom slider handle no longer stretches when the device is folded, unfolded, or rotated
+- The Ready button turns on once the analysis model is prepared, so mat boundary analysis starts more reliably
+- The pose model is prepared during the recording countdown, reducing memory spikes while recording
+- iOS: on wide screens such as iPhone Duo, the camera and review video fill the screen without black side bars, and the finish-hold outline stays aligned with the hold
+- iOS: on iPhone Duo, unfolding the device after Ready keeps the video ratio and mat boundary in place
+- iOS: on iPhone Duo, review buttons are centered and the camera screen's bottom icons are symmetric
+- iOS: the range-zoom slider handle no longer stretches when the device is folded, unfolded, or rotated
 
 ### TopOut 3.1
 
