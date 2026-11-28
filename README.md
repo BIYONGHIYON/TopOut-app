@@ -136,7 +136,7 @@ Android는 버튼 배치를 바꾸지 않고 내부 여백과 아이콘 간격, 
 ### TopOut 3.1
 
 - 등반 자세 인식 정확도 향상: 손목·발목 위치가 더 정확해져 등반 시작·종료 시점을 더 정확하게 감지
-- Android: 자세 인식 모델을 RTMPose로 교체
+- Android: 자세 인식 모델을 RTMPose로 교체하고, 모델 파일을 54.3MB에서 27.2MB로 줄임
 - iOS: 등반자 주변을 집중해서 분석해 작게 보이는 등반자와 빠른 동작도 더 잘 추적
 - iOS: 화면 회전 잠금을 켜 둬도 녹화 전에는 휴대폰 방향에 맞춰 세로·가로 화면 전환
 - 결과 화면 타임라인이 선택한 구간 길이에 맞춰 확대
@@ -308,7 +308,7 @@ When reporting a problem, please include your device model, operating-system ver
 ### TopOut 3.1
 
 - More accurate climbing pose recognition: wrists and ankles are located more precisely, so climb start and end are detected more accurately
-- Android: the pose model is now RTMPose
+- Android: switched to RTMPose and reduced its model file from 54.3 MB to 27.2 MB
 - iOS: analysis focuses on the area around the climber, tracking small or fast-moving climbers better
 - iOS: the camera screen follows the phone's orientation before recording even with rotation lock on
 - The review timeline zooms to fit the selected range
